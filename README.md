@@ -16,8 +16,7 @@
 - **Languages for Communication:** Kannada, English, Hindi  
 - **Core Skills:** C, C++, Java, Python, HTML, CSS, JavaScript, TypeScript, Problem Solving  
 - **Phone:** +91 6362572527  
-- **Email:** malve.ayush17@gmail.com  
-- **GitHub (project):** https://github.com/AyushMalve-17/Smart-price-analysis-in-agriculture-Mini-Project-  
+- **Email:** malve.ayush17@gmail.com   
 - **LinkedIn:** https://www.linkedin.com/jobs/?skipRedirect=true  
 - **Hobbies:** Playing Chess, Gaming
 
